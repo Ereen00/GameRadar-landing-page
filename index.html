@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameRadar — AI Game Finder</title>
+  <meta name="description" content="GameRadar uses AI to help you discover your next favorite game. Hardware-aware recommendations and Steam sale alerts." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300ffa3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            ink: {
+              900: '#06070b',
+              800: '#0b0d14',
+              700: '#11131c',
+              600: '#181b27',
+              500: '#222637',
+            },
+            neon: {
+              green: '#00ffa3',
+              cyan: '#22d3ee',
+              violet: '#a855f7',
+              pink: '#ec4899',
+            },
+          },
+          boxShadow: {
+            glow: '0 0 40px -10px rgba(0,255,163,0.45)',
+            'glow-violet': '0 0 40px -10px rgba(168,85,247,0.5)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(168,85,247,0.18), transparent 60%),
+        radial-gradient(900px 500px at -10% 20%, rgba(34,211,238,0.15), transparent 60%),
+        radial-gradient(700px 400px at 50% 110%, rgba(0,255,163,0.12), transparent 60%),
+        #06070b;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+    }
+    .gradient-text {
+      background: linear-gradient(120deg, #00ffa3 0%, #22d3ee 45%, #a855f7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .glass {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .feature-card { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+    .feature-card:hover { transform: translateY(-4px); border-color: rgba(0,255,163,0.35); box-shadow: 0 10px 40px -15px rgba(0,255,163,0.35); }
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+    .faq-icon { transition: transform .2s ease; }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+    .float { animation: float 6s ease-in-out infinite; }
+  </style>
+</head>
+<body class="font-sans text-slate-200 antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-ink-900/60 border-b border-white/5">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-neon-green/20 to-neon-violet/20 border border-white/10">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18M3 12h18"/>
+            <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="font-display text-lg font-bold tracking-tight">Game<span class="text-neon-green">Radar</span></span>
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+        <a href="#features" class="hover:text-white transition">Features</a>
+        <a href="#faq" class="hover:text-white transition">FAQ</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 transition text-sm">
+        Get in touch
+      </a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 grid-bg pointer-events-none"></div>
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-20 pb-24 sm:pt-28 sm:pb-32 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-slate-300 mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-neon-green animate-pulse"></span>
+        Powered by AI · Available on iOS
+      </div>
+
+      <div class="mx-auto mb-8 float">
+        <div class="mx-auto w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-gradient-to-br from-neon-green/30 via-neon-cyan/20 to-neon-violet/30 border border-white/10 shadow-glow flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 sm:w-12 sm:h-12 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18M3 12h18"/>
+            <circle cx="12" cy="12" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.05]">
+        The Future of <br class="hidden sm:block"/>
+        <span class="gradient-text">Game Discovery</span> is Here
+      </h1>
+      <p class="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-slate-400">
+        GameRadar uses AI to find your next favorite game. Describe what you want in plain language, match it to your hardware, and never miss a Steam sale again.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-ink-900 font-semibold hover:bg-slate-100 transition shadow-glow">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M16.365 1.43c0 1.14-.49 2.27-1.27 3.07-.83.85-2.18 1.5-3.31 1.41-.13-1.13.42-2.31 1.2-3.08.86-.84 2.31-1.47 3.38-1.4ZM20.5 17.06c-.55 1.27-.81 1.84-1.51 2.96-.98 1.55-2.36 3.49-4.07 3.5-1.52.02-1.91-.99-3.97-.98-2.06.01-2.49 1-4.01.98-1.71-.02-3.02-1.77-4-3.32-2.74-4.32-3.03-9.39-1.34-12.1 1.2-1.93 3.09-3.06 4.87-3.06 1.81 0 2.95.99 4.45.99 1.45 0 2.34-.99 4.43-.99 1.58 0 3.25.86 4.44 2.34-3.9 2.14-3.27 7.7.71 9.68Z"/></svg>
+          Download on App Store
+        </a>
+        <a href="#features" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl glass hover:bg-white/10 transition font-medium">
+          Learn more
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="mt-14 flex items-center justify-center gap-8 text-xs text-slate-500">
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AI-Powered</div>
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Hardware Aware</div>
+        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Sale Alerts</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="relative py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold">Built for <span class="gradient-text">real gamers</span></h2>
+        <p class="mt-3 text-slate-400">Three powerful features that turn endless scrolling into instant discovery.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <!-- AI Discovery -->
+        <div class="feature-card glass rounded-2xl p-7">
+          <div class="w-11 h-11 rounded-xl bg-neon-green/10 border border-neon-green/30 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4Z"/>
+              <path d="M5 22a7 7 0 0 1 14 0"/>
+              <path d="M19 4l1.5 1.5M4 19l-1.5 1.5M20.5 18.5L19 20M3.5 4.5 5 6"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-2">AI Discovery</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Describe the game you want in your own words — "cozy farming with mystery" or "fast-paced roguelike under 10 hours" — and let the AI surface perfect matches.</p>
+        </div>
+
+        <!-- Hardware Compatibility -->
+        <div class="feature-card glass rounded-2xl p-7">
+          <div class="w-11 h-11 rounded-xl bg-neon-cyan/10 border border-neon-cyan/30 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+              <path d="M7 8h10M7 12h6"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-2">Hardware Compatibility</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Match games to your PC or Mac with our tier-based compatibility system. No more guessing whether your rig can handle the next big release.</p>
+        </div>
+
+        <!-- Sale Alerts -->
+        <div class="feature-card glass rounded-2xl p-7">
+          <div class="w-11 h-11 rounded-xl bg-neon-violet/10 border border-neon-violet/30 flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/>
+              <path d="M10 21a2 2 0 0 0 4 0"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl font-semibold mb-2">Sale Alerts</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Track Steam discounts on your wishlist and get instant notifications the moment a game drops in price. Never overpay again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="relative py-20 sm:py-28">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="mt-3 text-slate-400">Everything you need to know about GameRadar.</p>
+      </div>
+
+      <div class="space-y-3">
+        <details class="glass rounded-xl px-5 py-4 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-medium text-base">How do hearts work?</span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-slate-400 text-sm leading-relaxed">You start with <strong class="text-slate-200">2 hearts</strong>. Each AI search consumes one heart. Hearts automatically refill at a rate of <strong class="text-slate-200">1 heart per hour</strong>, so you can always come back for more discoveries. Want unlimited searches? Upgrade to Premium.</p>
+        </details>
+
+        <details class="glass rounded-xl px-5 py-4 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-medium text-base">What are the benefits of Premium?</span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Premium unlocks <strong class="text-slate-200">unlimited AI searches</strong> (no more waiting for hearts to refill) and a completely <strong class="text-slate-200">ad-free experience</strong>. Focus on what matters — finding great games — without any interruptions.</p>
+        </details>
+
+        <details class="glass rounded-xl px-5 py-4 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-medium text-base">How to restore purchases?</span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Open the app and tap the <strong class="text-slate-200">Settings</strong> menu, then select <strong class="text-slate-200">"Restore Purchases"</strong>. Your previous Premium subscription will be reactivated automatically as long as you're signed into the same Apple ID used for the original purchase.</p>
+        </details>
+
+        <details class="glass rounded-xl px-5 py-4 group">
+          <summary class="flex items-center justify-between gap-4">
+            <span class="font-medium text-base">How can I contact support?</span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
+          </summary>
+          <p class="mt-4 text-slate-400 text-sm leading-relaxed">We're here to help. Reach our team anytime via email at <a href="mailto:lisowuapp@gmail.com" class="text-neon-green hover:underline">lisowuapp@gmail.com</a> and we'll respond as quickly as possible.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="relative py-20 sm:py-28">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+      <div class="glass rounded-3xl p-8 sm:p-12 text-center shadow-glow-violet">
+        <div class="inline-flex w-12 h-12 rounded-2xl bg-neon-violet/15 border border-neon-violet/30 items-center justify-center mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-neon-violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 5L2 7"/>
+          </svg>
+        </div>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="mt-3 text-slate-400 max-w-md mx-auto">Have a question, feedback, or feature idea? We'd love to hear from you.</p>
+        <a href="mailto:lisowuapp@gmail.com" class="mt-7 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-neon-green to-neon-cyan text-ink-900 font-semibold hover:opacity-90 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 5L2 7"/>
+          </svg>
+          lisowuapp@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 mt-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-neon-green/20 to-neon-violet/20 border border-white/10">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18M3 12h18"/>
+          </svg>
+        </span>
+        <span class="text-sm text-slate-400">© 2026 GameRadar. All rights reserved.</span>
+      </div>
+      <div class="flex items-center gap-6 text-sm text-slate-400">
+        <a href="https://mewing-conifer-7fe.notion.site/Privacy-Policy-33404abdc779804fab41c367c4dc06d4" target="_blank" rel="noopener" class="hover:text-white transition">Privacy Policy</a>
+        <a href="https://mewing-conifer-7fe.notion.site/Terms-of-Service-33404abdc77980b799a1cc44422cc1c7" target="_blank" rel="noopener" class="hover:text-white transition">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
