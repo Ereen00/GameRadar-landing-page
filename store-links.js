@@ -11,5 +11,5 @@
 window.STORE_LINKS = {
   appStore: "",
   googlePlay: "https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar",
-  discord: "",
+  discord: "https://discord.gg/C74zwcyKn",
 };
