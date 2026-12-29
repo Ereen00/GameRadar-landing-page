@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GameSeek — AI Game Finder</title>
   <meta name="description" content="GameSeek uses AI to help you discover your next favorite game. Hardware-aware recommendations and Steam sale alerts." />
+  <meta property="og:title" content="GameSeek: PC game finder" />
+  <meta property="og:description" content="Describe the game you want in your own words. Free PC games, Steam deals and games your PC can run. Free on Google Play." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gameseek-landing-page.vercel.app/" />
+  <meta property="og:image" content="https://gameseek-landing-page.vercel.app/rooms/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://gameseek-landing-page.vercel.app/" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300ffa3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -86,11 +93,12 @@
   <header class="sticky top-0 z-40 backdrop-blur-md bg-ink-900/60 border-b border-white/5">
     <nav class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5">
-        <img src="app_logo.png" alt="GameSeek" class="w-9 h-9 rounded-xl object-cover" />
+        <img src="/rooms/logo.png" alt="GameSeek" class="w-9 h-9 rounded-xl object-cover" />
         <span class="font-display text-lg font-bold tracking-tight">Game<span class="text-neon-green">Seek</span></span>
       </a>
       <div class="hidden md:flex items-center gap-8 text-sm text-slate-300">
         <a href="#features" class="hover:text-white transition">Features</a>
+        <a href="/play" class="hover:text-white transition">Play with friends</a>
         <a href="#faq" class="hover:text-white transition">FAQ</a>
         <a href="#contact" class="hover:text-white transition">Contact</a>
       </div>
@@ -106,11 +114,11 @@
     <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-20 pb-24 sm:pt-28 sm:pb-32 text-center">
       <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-slate-300 mb-6">
         <span class="w-1.5 h-1.5 rounded-full bg-neon-green animate-pulse"></span>
-        Powered by AI · Available on iOS
+        Powered by AI · Free on Google Play
       </div>
 
       <div class="mx-auto mb-8 float">
-        <img src="app_logo.png" alt="GameSeek" class="mx-auto w-20 h-20 sm:w-24 sm:h-24 rounded-3xl object-cover shadow-glow border border-white/10" />
+        <img src="/rooms/logo.png" alt="GameSeek" class="mx-auto w-20 h-20 sm:w-24 sm:h-24 rounded-3xl object-cover shadow-glow border border-white/10" />
       </div>
 
       <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.05]">
@@ -122,11 +130,7 @@
       </p>
 
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-        <button type="button" data-store="appStore" class="store-btn inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-white text-ink-900 font-semibold hover:bg-slate-100 transition shadow-glow">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span class="text-left leading-tight"><span class="block text-[10px] font-medium opacity-70">Download on the</span>App Store</span>
-        </button>
-        <button type="button" data-store="googlePlay" class="store-btn inline-flex items-center gap-2.5 px-6 py-3 rounded-xl glass hover:bg-white/10 transition font-semibold text-white">
+        <a data-play href="https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-white text-ink-900 font-semibold hover:bg-slate-100 transition shadow-glow">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 512 512">
             <path fill="#4285F4" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3L303.6 256 47 0z"/>
             <path fill="#34A853" d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1z"/>
@@ -134,8 +138,14 @@
             <path fill="#FBBC04" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/>
           </svg>
           <span class="text-left leading-tight"><span class="block text-[10px] font-medium opacity-70">GET IT ON</span>Google Play</span>
+        </a>
+        <button type="button" data-store="appStore" class="store-btn inline-flex items-center gap-2.5 px-6 py-3 rounded-xl glass hover:bg-white/10 transition font-semibold text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+          <span class="text-left leading-tight"><span class="block text-[10px] font-medium opacity-70">Coming soon to the</span>App Store</span>
         </button>
       </div>
+
+      <p class="mt-6 text-sm text-slate-400">Playing with friends tonight? <a href="/play" class="text-neon-green font-semibold hover:underline">Let one wheel pick the game</a>, right in the browser.</p>
 
       <div class="mt-14 flex items-center justify-center gap-8 text-xs text-slate-500">
         <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AI-Powered</div>
@@ -195,6 +205,23 @@
     </div>
   </section>
 
+  <!-- PLAY WITH FRIENDS -->
+  <section id="friends" class="relative py-10 sm:py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="glass rounded-3xl p-8 sm:p-12 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold">What do we <span class="gradient-text">all play tonight?</span></h2>
+          <p class="mt-4 text-slate-400 leading-relaxed">Send one link to your friends. Everyone adds their PC, budget and Steam library, GameSeek finds games the whole group can run, and the same wheel stops on one game on every screen.</p>
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a href="/play" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-gradient-to-r from-neon-green to-neon-cyan text-ink-900 font-semibold hover:opacity-90 transition">Start a room</a>
+            <span class="self-center text-sm text-slate-500">Free, no sign-up, up to 8 friends</span>
+          </div>
+        </div>
+        <img src="/rooms/og.png" alt="The GameSeek wheel: weakest PC, lowest budget, everyone's Steam library, one game" class="rounded-2xl border border-white/10 w-full" loading="lazy" width="1200" height="630" />
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq" class="relative py-20 sm:py-28">
     <div class="max-w-3xl mx-auto px-5 sm:px-8">
@@ -225,7 +252,7 @@
             <span class="font-medium text-base">How to restore purchases?</span>
             <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
           </summary>
-          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Open the app and tap the <strong class="text-slate-200">Settings</strong> menu, then select <strong class="text-slate-200">"Restore Purchases"</strong>. Your previous Premium subscription will be reactivated automatically as long as you're signed into the same Apple ID used for the original purchase.</p>
+          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Open the app and tap the <strong class="text-slate-200">Settings</strong> menu, then select <strong class="text-slate-200">"Restore Purchases"</strong>. Your previous Premium subscription will be reactivated automatically as long as you're signed into the same Google Play account used for the original purchase.</p>
         </details>
 
         <details class="glass rounded-xl px-5 py-4 group">
@@ -272,11 +299,12 @@
   <footer class="border-t border-white/5 mt-10">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-2.5">
-        <img src="app_logo.png" alt="GameSeek" class="w-8 h-8 rounded-lg object-cover" />
+        <img src="/rooms/logo.png" alt="GameSeek" class="w-8 h-8 rounded-lg object-cover" />
         <span class="text-sm text-slate-400">© 2026 GameSeek. All rights reserved.</span>
       </div>
       <div class="flex items-center gap-6 text-sm text-slate-400">
-        <a href="https://mewing-conifer-7fe.notion.site/Privacy-Policy-33404abdc779804fab41c367c4dc06d4" target="_blank" rel="noopener" class="hover:text-white transition">Privacy Policy</a>
+        <a href="https://mewing-conifer-7fe.notion.site/Privacy-Policy-33404abdc779804fab41c367c4dc06d4" target="_blank" rel="noopener" class="hover:text-white transition">App Privacy</a>
+        <a href="/rooms-privacy" class="hover:text-white transition">Website Privacy</a>
         <a href="https://mewing-conifer-7fe.notion.site/Terms-of-Service-33404abdc77980b799a1cc44422cc1c7" target="_blank" rel="noopener" class="hover:text-white transition">Terms of Service</a>
       </div>
     </div>
@@ -296,6 +324,7 @@
   </div>
 
   <script src="store-links.js"></script>
+  <script src="/rooms/source.js"></script>
   <script>
     (function () {
       var links = window.STORE_LINKS || {};
