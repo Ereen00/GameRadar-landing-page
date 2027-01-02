@@ -83,7 +83,7 @@ export function layout({lang, path, title, desc, page, body, alternates = {}, js
 <html lang="${lang}" data-page="${page}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">${page.startsWith('home') ? '\n<meta name="google-site-verification" content="R60pXKSIfX6jv8PFXeg6u4P1Ecbj_roGs3Ir0qwtesw">' : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE + path}">
