@@ -1,0 +1,353 @@
+= co-op-games-under-10-dollars | Co-op games under $10 | co-op game under $10 for tonight
+? price<=10 coop
++ Four friends, four copies: with co-op games the price counts more than once. Every game here normally costs $10 or less in the US, without waiting for a sale, and is still good on the tenth evening.
+1966720 Collect scrap on abandoned moons, meet your quota and listen to your friends disappear one by one. Needs voice chat to be funny.
+550 The co-op campaign everybody knows. Long life thanks to community maps, and it runs on almost any PC.
+105600 Hundreds of hours of digging, building and bosses in one world that a friend can host.
+3527290 Climb a mountain that changes daily. Simple rules, and a run takes one evening.
+3241660 Carry fragile things past monsters. The more careful you are, the worse it goes.
+620 For exactly two people: a separate puzzle campaign that never makes one of you wait.
+774801 Crabs, guns and builds that get out of hand. Runs are short, so it fits late evenings.
+1509960 Two to eight players push, jump and carry together. Works with people who never play games.
+1274570 Horror for four with a clear goal: burn the offerings before the host catches you.
+3146520 Fish, chat and draw on the ground. Not a challenge, just a nice place to sit with friends.
+218620 Heists with masks, drills and plans that always fail. Old, large and often very cheap.
+
+= couch-co-op-games-for-two | Couch co-op games for two | game for two people on one sofa
+? local
++ One computer, two controllers, one sofa. All these games have shared-screen co-op on Steam, and each works with two people instead of only with a full room.
+1426210 Made only for two, with new abilities in every chapter. The safest choice for couples.
+413150 Split-screen farming. One waters, the other goes to the mines, and nobody can lose.
+268910 Hard bosses for two people who can laugh about losing for the twentieth time.
+1222700 Escape from prison as a film for two. About six hours, best in two evenings.
+728880 Cook together in kitchens that fall apart. Good practice in talking clearly.
+204360 Simple knights, silly jokes and a lot of buttons to press. Ideal for a mixed level of skill.
+2001120 The newer one by the makers of It Takes Two, moving between science fiction and fantasy.
+252110 One spaceship with more stations than people. You are always running, never bored.
+238460 Theatre, cats and platforms. You can help your partner or push them into the water.
+35720 Three heroes, physics puzzles and a fairy-tale look. Calm enough for a Sunday.
+1225570 Two yarn figures on one thread. Gentle, short and easy to pick up.
+
+= games-for-low-end-pc | Good games for a low-end PC | games that run on an old laptop
+? ram<=4
++ An old laptop is not the end of playing. According to their Steam pages, all these games ask for 4 GB of memory or less, and none of them feels like a compromise.
+413150 The farm runs on nearly everything and can fill a whole winter.
+620 Still one of the best games ever made, and it was built for the computers of 2011.
+391540 A small window, a big story. If your PC shows this page, it will probably run it.
+504230 A sharp platformer that needs no graphics card, only patience.
+250900 Endless runs in tiny rooms. Ideal for a laptop without a mouse if you have a controller.
+294100 A whole colony in a small download. It slows down only when your colony gets very large.
+590380 Turn-based and clean, perfect for a touchpad.
+1092790 A card game with secrets that does not need fast hardware.
+212680 A spaceship you command with clicks. Runs on very old computers.
+200510 Modern squad tactics from a time when 2 GB of memory was normal.
+1794680 Hundreds of enemies, hardly any system requirements.
+
+= games-for-2-gb-ram | PC games that need only 2 GB of RAM | games for a PC with 2 GB RAM
+? ram<=2
++ With 2 GB of memory even the browser is a heavy program. These games name 2 GB or less as their minimum on Steam. Close everything else before you start.
+391540 Asks for 2 GB and little else. Play it without reading about it.
+400 Two hours of perfect puzzles, and the start of everything in Portal 2.
+40800 Pure reflexes. It restarts faster than your PC can complain.
+239030 A desk, a stamp and a family to feed. Tiny and unforgettable.
+3590 The tower defense your parents would also like.
+274170 Loud, quick and brutal. Two-dimensional, so the speed stays high.
+288160 A beautiful puzzle box you open with the mouse. Done in an evening.
+239820 Start a game studio in a garage in the 80s and work through the years.
+221380 The older HD edition of the classic, which needs far less than the new one.
+22380 A whole role-playing desert from 2010. Add the community fixes before you start.
+1948280 Villagers, trees and goblins as cards on a table. Hard to stop.
+
+= pc-games-under-5-dollars | The best PC games under $5 | really good game for less than $5
+? price<=5
++ Cheap does not mean small. These games normally cost $5 or less in the US, without a sale, and more than nine in ten Steam reviews are positive for nearly all of them.
+1794680 The best hours per dollar on Steam. You only move, and everything else grows.
+945360 Still the simplest way to make eight people distrust each other.
+1942280 A potato with six weapons. Runs of twenty minutes, hundreds of builds.
+3590 Old, friendly and still better than most newer tower defenses.
+2835570 Russian roulette with a shotgun and strange helpers. Fifteen minutes of tension.
+288160 A puzzle box full of hidden drawers. You want to touch everything.
+70300 Gravity as a jump button, with music you will hum for days.
+221640 One screen, one minute, no mercy. Perfect before going to bed, or the opposite.
+1046030 Place small buildings on small islands and watch the points. Calm and clever.
+647960 A complete real-time strategy game in the style of the 90s, with multiplayer and mods.
+3146520 Online fishing and chatting with your friends' animal characters.
+360740 You fall down a well with guns on your boots. Each run lasts a few minutes.
+
+= horror-games-for-low-end-pc | Horror games for a low-end PC | scary game for an old laptop
+? ram<=6
++ Fear is cheap to compute: a dark corridor and a good sound are enough. These horror games ask for 6 GB of memory or less on Steam, most of them for much less.
+238320 A camera, a clinic and no weapons. The reference for hiding under beds.
+214490 One alien that hunts you for the whole game. Looks expensive, runs on old cards.
+282140 Less running, more thinking. A story under the sea that stays with you.
+274520 Seen from above and still frightening. At night you hear what you cannot see.
+1262350 Old-school survival horror with limited pockets and a sad love story.
+555220 A school in 1960s Taiwan. Short, based on real history and very sad.
+319510 Sit still, watch cameras, save power. Almost no requirements.
+304240 The mansion that started a genre, in its beautiful fixed-camera remake.
+223710 A free fan-made game with its own campaign, and better than many paid ones.
+962400 Escape a house in five days while the owner listens. Simple and effective.
+2182400 The cheapest scare here, for a single evening with friends watching.
+
+= open-world-games-for-low-end-pc | Open-world games for a low-end PC | open world game for a weak PC
+? ram<=4
++ Big maps do not have to be new maps. These open worlds ask for 4 GB of memory or less on Steam, so they also work on a family computer.
+22380 The Mojave desert full of factions and lies. Nothing else on this page has better writing.
+72850 The 2011 version is lighter than the Special Edition and just as large.
+307690 Hong Kong, kung fu and karaoke. Underrated when it came out, loved today.
+8190 A tropical island, a grappling hook and far too many explosions.
+264710 An ocean instead of a map. Set the details low and dive.
+242050 The Caribbean as a playground, with your own ship and crew.
+200260 A dense small city and the best Batman of them all.
+105600 Two dimensions, but larger worlds than many 3D games.
+322330 Random islands and seasons. Runs on weak PCs and is better with a friend.
+48700 Medieval war on a huge map from 2010, with thousands of mods.
+323320 Climb a giant plant to the sky. Small, charming and very light.
+
+= shooters-for-low-end-pc | Shooters that run on a low-end PC | fast shooter for an old PC
+? ram<=4
++ Smooth movement is worth more in a shooter than pretty light. These ask for 4 GB of memory or less on Steam and still feel good today.
+550 Four players, thousands of zombies and a game that knows when to scare you.
+440 Free, colourful and full of classes. It still has crowded servers.
+636480 Large battles against bots, made by one person, with a flood of maps and mods.
+286690 The Moscow underground as a story shooter. The heaviest one here, so use low settings.
+519860 Fast and dirty in the style of the 90s, and made for weak computers.
+8870 A city in the clouds and a companion who throws you ammunition.
+49520 Loot, jokes and four-player co-op for a whole month.
+1876590 A retired agent in a forest, in levels of about a minute that you repeat until they look like a film.
+2443360 A small shooter in the look of the late nineties, with aliens, jokes and a very low price.
+824600 A Czechoslovak bunker in 1986, drawn like an old MS-DOS game.
+
+= strategy-games-for-low-end-pc | Strategy games for a low-end PC | strategy game for a laptop without a graphics card
+? ram<=4
++ Strategy games are the best friends of old laptops: turns have time. These name 4 GB of memory or less as their minimum on Steam.
+8930 One more turn, on a computer that is more than ten years old.
+294100 Every colony becomes a story about a fire, a wedding and a mad squirrel.
+813780 Knights and farms in the modern edition, which still does not ask for much.
+200510 Squads, aliens and shots that miss at 95 percent.
+569480 A small kingdom with dragons and Vikings. Friendly, and good for short sessions.
+590380 Eight by eight tiles and no luck in the fights.
+1455840 Lay landscape tiles until you have built a small country. No enemies at all.
+418240 Samurai stealth from above, planned in real time.
+535930 Run a hospital full of ridiculous diseases.
+212680 Lead a crew through the galaxy and make bad decisions under pressure.
+
+= good-games-for-mac | Good games that run on a Mac | game for my MacBook
+? mac
++ Steam lists a Mac version for all of these. Most are not demanding, so a MacBook is enough. Check the system requirements for your macOS version, because some older games no longer start on new systems.
+1086940 The big one: a complete role-playing world that also runs well on Apple chips.
+1145360 Fast, beautiful and made for a controller on the train.
+413150 The farm that fits into every break.
+367520 A large dark kingdom for very little money.
+427520 Factories with no limit except your evening.
+2379780 Poker without opponents. Dangerous on a laptop you also use for work.
+646570 The card game with the highest number of "only one more" runs.
+294100 A colony builder that you play mostly with the mouse and a pause button.
+1332010 You are a cat in a city of robots. Short, lovely and a good test for your Mac's graphics.
+1868140 Dive by day, sell sushi at night.
+1092790 A strange card game that gets stranger.
+
+= best-free-games-on-steam | Free games on Steam that are worth your time | free game that isn't pay to win
+? free
++ Free games cost time, so that is what this list looks at. All of these are free on Steam all year. Some sell costumes, expansions or boosters, and the notes say so where it matters.
+440 Nine classes, twenty years of maps and hats. You lose nothing by paying nothing.
+230410 Space ninjas with hundreds of hours of missions. You can trade for the paid currency with other players.
+238960 The deepest action RPG there is. The shop sells looks and storage space.
+319630 The first episode of a very good story. The other episodes cost money.
+1625450 Made as a joke and better than many serious survival games. Gather, build and beat bosses with friends.
+223710 A full horror campaign made by fans, alone or in co-op.
+304930 Survival with blocks and zombies, and thousands of community servers.
+582500 Two people, two rooms, one radio. An hour of puzzles that sells the rest of the series.
+563560 Top-down alien shooting for teams, with no shop to annoy you.
+203770 The medieval family drama. The base game is free, and its many expansions are not.
+1568400 An hour of beautiful pixel platforming that asks for nothing.
+
+= cozy-games-on-steam | Cozy games on Steam for a quiet evening | cozy game to relax after work
+? positive>=92
++ Cozy is not the same as easy. It means that nobody hurries you and nothing is lost. At least 92 percent of Steam reviews are positive for each of these.
+1055540 Two hours on a mountain with friendly animals. The best first cozy game.
+2198150 Draw castles and garden walls with the mouse. There is no wrong way.
+1574580 You run a plant shop and find the right herb in an old book, with a cat on the counter.
+2133760 Park your small bookshop by the sea and recommend a novel to each customer.
+1177980 Be a cat. Steal shoes, wear hats, find the way home.
+1307580 Take photos with a black and white camera to help the people you meet.
+2678990 One street, a few shops and a raccoon or two. Short and sweet, for less than a coffee.
+1586800 An alligator in a costume plays heroes with friends on an island.
+1135690 Put a life back on its shelves after every move.
+3035120 Seat people next to those they can stand. A puzzle game about good manners.
+2113850 A quiet room for your character while you work or study yourself.
+
+= short-games-to-finish-in-one-evening | Short games you can finish in one evening | short game I can finish tonight
+? positive>=90
++ Not every game needs a month. These are usually finished in one evening, two at the most, and each has an ending you will want to talk about.
+1055540 Reach the top of the island or get lost on purpose. Both take about two hours.
+557600 Picture puzzles drawn by hand, where one window leads into another.
+501300 Every room tells the last day of somebody in the family.
+304430 A boy runs. You find out why, or you do not.
+288160 One locked box on one table. You open it for two hours.
+702670 Swallow a town as a hole in the ground.
+1122720 A pop album you play with motorbikes, swords and hearts.
+400 The cake joke is old, the puzzles are not.
+225080 Two brothers, one controller. The idea behind that becomes clear at the end.
+206440 Two doctors give a dying man his last wish as a memory. Bring tissues.
+2366980 An English town full of absurd people who need small favours.
+
+= funny-co-op-games-for-friends | Funny co-op games for a group of friends | funny game to play on Discord with friends
+? coop
++ The best moments in these games are not in the trailer, because your friends make them. All support co-op on Steam, and most of them are cheap enough to talk the whole group into.
+2881650 Film monsters for views and watch your own death on a sofa afterwards.
+3241660 Careful with the vase. Too late.
+1966720 The company wants its scrap and your friend wants to go back for one more thing.
+3949040 Bring a motorhome home through the wild. Somebody has to hold the winch.
+477160 Arms of rubber, puzzles of stone.
+2567870 One chain, four people, one long way down.
+996770 Professional movers who never use the door.
+1599600 Open a restaurant, lose control on day five.
+850190 Up to four goats, one island and no plan at all.
+548430 Proper missions with a beer before and after. The most complete game on the list.
+1943950 Lost in yellow corridors with one torch between four people.
+
+= pc-games-for-6-or-more-players | PC games for six or more players | game for a group of eight friends
+? multi
++ Most co-op games stop at four, so somebody always has to watch. These allow at least six people together. Some need a server or a lobby that one of you creates.
+945360 Up to fifteen people in one lobby and one discussion after another.
+1568590 The same idea with more roles and voice chat built in, for free.
+1509960 Puzzles for up to eight that fail when a single person is not paying attention.
+892970 Ten Vikings on one server. Build a village in which everyone has a house.
+602960 A submarine with jobs for a large crew, from captain to doctor.
+431240 Mini golf for up to twelve, with a lot of shouting at the last hole.
+880940 A board game full of traps and minigames for up to eight.
+477160 Up to eight rubber people on one level. Nothing gets solved, everybody laughs.
+1621690 Up to eight miners can share one underground base.
+1483870 Draw and guess in large groups. The worse you draw, the better.
+285900 Eight soft fighters, one truck, no rules.
+774861 Eight people in the snow, two of them lie.
+
+= online-co-op-games-for-two | Online co-op games for two players | online game for me and one friend
+? coop
++ Some games are at their best with exactly one friend. These work online, each from your own home, and do not feel empty without a full team.
+1426210 Only one of you has to buy it. The other joins with the free Friend's Pass.
+2001120 The same offer with the newer game: one copy is enough for two.
+620 Two robots, two portal guns each and a voice that wants you to argue.
+435150 A hundred hours of role-playing in which you do not have to agree with each other.
+648800 A raft, a shark and always something to build. Calm enough for talking.
+413150 One shared farm. Agree on the money before you start.
+962130 Exploring a garden as two tiny people is scary and funny at the same time.
+692890 Quick shooter runs made for one or two. Good for forty minutes after work.
+1335790 One is the agent, the other is the hacker. Neither sees the other's screen.
+677160 Two rooms, one radio. If you cannot explain things, you will drown.
+582010 Hunts are easier with a second hunter, and armour for both takes weeks.
+
+= good-games-for-steam-deck | Good games for the Steam Deck | game for my Steam Deck on the sofa
+? deck
++ Valve tests games on its own handheld and marks the ones that need no changes as Verified. Every game on this list carries that mark, and each is also pleasant in short sessions on a small screen.
+1145360 A run takes half an hour, and you can put the Deck to sleep in the middle of a fight.
+413150 One farm day is about fifteen minutes. Exactly one bus ride.
+2379780 Cards are easy to read on the small screen, and the battery lasts.
+367520 Precise controls that feel made for thumbs.
+1794680 One stick is enough. The other hand is free for coffee.
+1868140 Short dives, a restaurant in the evening and a picture that looks great on the screen.
+588650 Quick action without long loading.
+504230 The d-pad was made for this.
+1145350 The second Hades is larger in every direction and just as good on the go.
+1313140 Fight for ten minutes, then look after your little village of followers.
+620 Puzzles you can think about while the screen is off.
+
+= co-op-survival-games | Co-op survival games to play with friends | survival game to play with three friends
+? coop tag:Survival
++ The first night together in a survival game is hard to beat: nobody knows anything and everybody is hungry. These games differ in how hard they push, so read the notes before your group picks one.
+892970 The best balance of building, exploring and bosses. Dying costs you skill, so it still hurts.
+648800 A friendly start. The sea brings the material to you, and the shark brings the tension.
+1326470 Cannibals, caves and very good building, for up to eight people.
+962130 You are as big as an ant. Good for groups that do not like grey, brutal worlds.
+322330 Strict, strange and full of things to learn. For groups that enjoy failing together.
+108600 The most realistic end of the world. A scratch can finish you, so plan like adults.
+1621690 Digging, farming and bosses without much pressure. Ideal for mixed groups.
+251570 Every seventh night a horde comes, and all your building is tested.
+1203620 A large fantasy world with classes, so that everyone has a role.
+526870 Not hunger but factories. Survival fans who like planning will stay for months.
+
+= story-games-for-low-end-pc | Story games for a low-end PC | game with a great story for an old laptop
+? ram<=4
++ Good writing needs no graphics card. These games ask for 4 GB of memory or less on Steam, and people still talk about their endings years later.
+632470 A detective with no memory and a whole parliament in his head. The best writing in any game for many people.
+391540 Every fight can end without killing. The game remembers what you do.
+319630 A girl can turn back time and still makes things worse. The first episode is free.
+239030 The story happens at a border desk, one passport at a time.
+481510 A cat drops out of college and comes home to a town that is losing its jobs.
+206440 Four hours, no fights, and a memory that changes everything.
+501300 A family house in which every room is a short story.
+1677770 You solve deaths by looking at frozen scenes and filling in the words.
+282070 War seen from a cellar, with people who need medicine more than weapons.
+447530 You mix drinks for strange people and decide by the glass how the night goes.
+420530 A child in a dark world who knows that you are sitting at the computer.
+
+= roguelikes-for-beginners | Roguelikes for beginners | roguelike for someone who never played one
+? tag:Rogue
++ In a roguelike you lose, learn something and start again. That sounds hard, but some of them are very patient teachers. The list goes from gentle to demanding.
+1794680 You only steer. The game teaches the idea of a build within ten minutes.
+2379780 You know poker? Then you know half of it.
+1942280 Short waves and a shop in between. Difficulty rises slowly.
+1145360 You get stronger between runs, and losing moves the story on. The kindest way to start.
+646570 Turn-based, so you have all the time you need for a decision.
+1092790 A card game that is also a mystery. You will want to go on for the story alone.
+632360 The same idea as a 3D shooter, and up to four friends can learn it together.
+588650 Fast fighting, but also help settings that make everything easier.
+311690 Cute bullets, serious difficulty. Come here when you want more.
+212680 One ship, many bad decisions. Use the easy mode without shame.
+
+= detective-games-on-pc | Detective games that let you think for yourself | detective game where I solve the case myself
+? tag:Detective
++ Many crime games show you the solution and let you press a button. In these you have to understand the case, and some of them never tell you that you are wrong.
+653530 A ghost ship, sixty fates and a book you fill in alone. The high point of the genre.
+1677770 Frozen crime scenes and a list of words. Clear rules, clever cases.
+632470 More role-playing than puzzle, but nobody investigates with more personality.
+2716400 The follow-up: larger cases in the 1970s, and a second layer that ties them together.
+368370 Real filmed police interviews and a search box. You decide which word to type next.
+942970 You only hear the case. Walk through a building of voices and write down who is who.
+624270 An empty town, an old murder and a notebook you have to fill in yourself. No markers, no hints.
+2637990 A duck with a hat and a stolen lunch. Two hours, good for a first case.
+1160220 An island of immortal suspects, and you decide when the trial begins.
+1574580 You sell plants, but your customers pull you into an occult murder.
+
+= city-building-games | City-building games from relaxed to merciless | city builder for a rainy weekend
+? tag:City
++ Some people want to draw pretty streets, and others want to keep hungry people alive in the snow. Both play city builders. The list starts calm and gets harder.
+1291340 No goals and no money. You click coloured houses into the sea.
+287980 Not streets but metro lines. Simple shapes, and the crowd grows until your network breaks.
+1455840 Tiles with forests, rails and villages. A puzzle that looks like a holiday.
+569480 A kingdom with a wall, farms and now and then a dragon.
+1062090 Beavers build dams before the next drought comes.
+255710 Roads, buses and traffic jams without end. The classic for big modern cities.
+916440 The age of steam with trade routes, islands and supply chains that want a lot of attention.
+1336490 A rainy forest, short rounds and hard choices between what people need.
+323190 The cold kills, and you decide what your city is ready to do about it.
+1363080 A medieval village with a real economy and some land to fight over.
+
+= party-games-for-four-players-on-one-pc | Party games for four people on one PC | party game for four people on one TV
+? localparty
++ Connect the PC to the television, collect every controller in the house and start. These games are explained in one minute and allow several people on one screen.
+386940 You build the level together and then hope the others fail in it.
+674940 Stick figures, weapons and rounds of ten seconds.
+285900 Soft fighters throw each other off trucks. Everybody can play it immediately.
+251470 Four archers in one room. Simple, fast and very fair.
+431240 Mini golf for a calmer round between two fights.
+880940 A board game with minigames, for those who like revenge.
+1509960 Nobody wins alone. Good after a loud argument.
+728880 The kitchen brings out everyone's true character.
+1686940 Little slimes with strange abilities, and rounds of half a minute.
+323850 Stand still and you die. The rules change every few seconds.
+
+= pc-games-for-people-who-never-play | PC games for people who never play games | easy game for someone who never plays
+? positive>=92
++ Two sticks and a camera are hard when you have never used them. These games need only a mouse or a few keys, explain themselves and do not punish mistakes.
+1135690 You take things out of boxes and find places for them. Everybody understands it.
+1055540 You walk, climb and glide on a friendly island. Nothing can go wrong.
+3590 Plants shoot at zombies. Three clicks and you know how it works.
+288160 Touch, turn and open a mysterious box. The mouse is enough.
+1455840 Tiles, like a quiet board game for one.
+239030 Reading and comparing passports. Tense, but you never need quick fingers.
+557600 Four pictures that belong together. No text at all.
+501300 Walk through a house and listen to a family's story.
+2198150 Draw a castle. Nobody gives you marks.
+1177980 A cat in a friendly town. A first step into games with a camera.

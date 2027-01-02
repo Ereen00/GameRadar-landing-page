@@ -1,11 +1,26 @@
 {
   "cleanUrls": true,
-  "rewrites": [{ "source": "/r/:code([A-Za-z0-9]{6})", "destination": "/room" }],
+  "redirects": [
+    { "source": "/", "destination": "/tr", "permanent": false,
+      "has": [{ "type": "header", "key": "accept-language", "value": "^tr([-,;].*)?$" }],
+      "missing": [{ "type": "query", "key": "lang" }] }
+  ],
+  "rewrites": [
+    { "source": "/r/:code([A-Za-z0-9]{6})", "destination": "/room" },
+    { "source": "/free-pc-games", "destination": "/api/free?lang=en" },
+    { "source": "/tr/ucretsiz-pc-oyunlari", "destination": "/api/free?lang=tr" },
+    { "source": "/de/kostenlose-pc-spiele", "destination": "/api/free?lang=de" },
+    { "source": "/es/juegos-gratis-pc", "destination": "/api/free?lang=es" },
+    { "source": "/pt/jogos-gratis-pc", "destination": "/api/free?lang=pt" },
+    { "source": "/pl/darmowe-gry-pc", "destination": "/api/free?lang=pl" },
+    { "source": "/ru/besplatnye-igry-pc", "destination": "/api/free?lang=ru" }
+  ],
   "headers": [
-    { "source": "/(play|rooms-privacy|room|r/.*)", "headers": [
+    { "source": "/(.*)", "headers": [
       { "key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' https: data:; connect-src 'self' https://yczwkmdcmbhbxujfqmgv.supabase.co https://web-production-a21c5.up.railway.app; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'" },
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
       { "key": "X-Content-Type-Options", "value": "nosniff" }] },
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }] },
     { "source": "/r/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
   ]
 }

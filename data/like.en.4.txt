@@ -1,0 +1,119 @@
+= cities-skylines | 255710 | Cities: Skylines | relaxed city builder with traffic to fix
++ Cities: Skylines is a traffic game that lets you paint a city around it. City builders have moved in many directions since, from calm to cruel.
+916440 Cities as production chains. Each new class of citizens wants something from another island.
+492720 A small island, its elections and a dictator with a sense of humour. Shorter sessions and clear missions.
+784150 A planned economy with real construction: nothing exists until workers and steel arrive. The deepest on this list.
+1066780 If you only care about the roads and rails: build the network, and the cities grow by themselves.
+1084020 2D, cheap and friendly to old laptops, with the feeling of the classic city builders.
+24780 The old king of zoning. Its regional maps still have no real replacement.
+323190 One city, one crater and a falling temperature. A builder that asks what kind of leader you are.
+
+= civilization-6 | 289070 | Sid Meier's Civilization VI | turn-based strategy for long evenings
++ "One more turn" is a promise nobody keeps. If Civilization VI has no surprises left, these keep the map and change the rules.
+8930 The previous part is calmer and easier on old computers. Many people still prefer its cleaner map.
+1669000 Design your own fantasy people and fight battles on a tactical map. Combat is the main course.
+597180 One dynasty per game, with marriages, ambitions and orders that run out. Civ with characters.
+289130 Fantasy factions that do not just differ by bonus: one cannot declare war, another never builds a second city.
+392110 The same studio in space, with politics, beautiful art and a friendlier start than most space strategy.
+281990 Real time instead of turns. You write your own species and meet a galaxy of other people's mistakes.
+874390 A Civ-like in half an hour. Square tiles, few rules, and it runs on anything.
+
+= age-of-empires-2 | 813780 | Age of Empires II: Definitive Edition | classic real-time strategy with castles and armies
++ Age of Empires II is still growing after more than twenty-five years. For more walls, farms and knights, or for something the series never tried, look here.
+1466860 Modern 3D, with civilisations that really play differently and campaigns told like documentaries.
+933110 Ships, cannons and home cities that send supplies. The underrated one of the family.
+1934680 The same economy with gods, minotaurs and lightning.
+466560 Small teams of Vikings, land divided into zones and hard winters. Matches are shorter.
+2140020 Build the castle first and think about the army later. The economy is about bread and fear.
+287450 Border lines, cities and a march from the ancient world to the modern one in a single match.
+1213210 The fast, loud branch of the genre with two rebuilt classics in one package.
+
+= crusader-kings-3 | 1158310 | Crusader Kings III | medieval strategy about family and betrayal
++ In Crusader Kings III the best empire is worth nothing if your heir is an idiot. The games here put people, families or maps at the centre.
+203770 The older game is free to start and has years of extra content. Harder to read, and crueller.
+236850 States instead of families. Trade, colonies and alliances over four centuries.
+597180 Turn-based history in which your ruler ages, marries and has difficult children.
+261550 Be one knight on that map. You fight in the battle yourself and slowly collect land and vassals.
+1115690 A small kingdom with a king who must disappoint somebody every day. Done in a few evenings.
+736820 Real-time medieval Europe with spies, marriages and simpler rules. Good for shorter games.
+779340 Generals with friendships and grudges, and large battles that you command.
+
+= mount-and-blade-2-bannerlord | 261550 | Mount & Blade II: Bannerlord | lead an army and fight in the battle myself
++ Bannerlord is the only place where you can trade grain in the morning and lead a cavalry charge at noon. These each take one half of that.
+48700 The older game. Simpler looks, more personality and a huge number of free mods.
+1527950 You lead a mercenary band through turn-based fights and worry about food and pay.
+1094520 The same map, army and fighting formula in a desert of myths, drawn in ink colours.
+1771300 One man, one sword and a believable Middle Ages. Fights are duels, not battles.
+1824220 Only the battle: sixty-four players, castles, screams and flying limbs.
+1158310 Only the politics: marry, plot and inherit from a map.
+1129580 Only the peace: found a village, farm, hunt and pass it to your son.
+
+= kenshi | 233860 | Kenshi | harsh open world where I start as nobody
++ Kenshi does not care about you, and that is the attraction. Very few games are as open and as unkind. These share a part of it.
+294100 Your people lose limbs and minds here as well, but you control the whole colony from above.
+261550 Start with nothing, hire a few people and become a power on the map.
+108600 One fragile person and a world that goes on without you.
+1527950 A band of mercenaries with wages, wounds and no main quest to follow.
+250520 An old-school RPG under the earth. It explains little, forgives less and leaves you a lot of freedom.
+632300 Survive as a homeless person in a cold city. Small in size, just as strict.
+440900 Build a base in a brutal desert and capture enemies to work for you.
+
+= frostpunk | 323190 | Frostpunk | survival city builder with hard decisions
++ Frostpunk is a city builder with an end date. The pressure comes from the law book, not from the map. These keep the cold, the pressure or the guilt.
+1601580 The sequel thinks in districts and decades, and your parliament no longer agrees with you.
+1113120 The last humans on one space station. Hull, hunger and trust all drop at the same time.
+1336490 Short runs in endless rain. You build a new town every hour and take upgrades home.
+282070 Frostpunk's guilt at the size of one house. Civilians, a war and a cold winter.
+644930 No laws, only walls. One infected house can end six hours of work.
+1121640 A village on the back of a giant creature that you need to keep alive as well. Kinder in tone.
+933820 People return to the surface after a nuclear disaster and fight drought and poisoned rain.
+
+= manor-lords | 1363080 | Manor Lords | medieval village builder with a realistic look
++ Manor Lords looks like a painting and builds like a real village. While it keeps growing in early access, these scratch a similar itch.
+690830 Organic medieval towns without a grid. No battles to fear, and lovely to look at.
+773790 An 18th-century Ukrainian town built by hand, literally: fences and paths follow your mouse.
+1029780 One village, one castle and every resident by name, with sieges in 3D.
+242920 The quiet classic about keeping a few families alive. Simple to learn and merciless in the first winter.
+1129580 The same era at eye level. You cut the wood yourself and then run the village.
+466560 If you came for the land and the soldiers: Viking strategy with zones and seasons.
+1336490 More game, less scenery. Each settlement is a new puzzle with a clear goal.
+
+= papers-please | 239030 | Papers, Please | moral choices in a boring government job
++ Papers, Please makes a stamp feel like a weapon. Here are other small jobs in which doing your work well is the wrong thing, or the only thing.
+475550 You are the landlord, and the state wants to know what your tenants do at night.
+733790 A bouncer in a Britain that wants you gone. More jokes, same document checks.
+756800 Inspect cars at a border post in first person: open seats, compare papers, get shot at.
+653530 The same creator's next game. One notebook, one ship and sixty people to identify.
+1166290 You are Death's office clerk and choose who lives today.
+447530 No stamps, only drinks. You run a bar at the end of the world and listen.
+658850 You watch strangers through cameras for a company and are told not to interfere.
+
+= powerwash-simulator | 1290000 | PowerWash Simulator | relaxing game about cleaning
++ PowerWash Simulator is proof that a progress bar and dirt are enough. These give the same slow satisfaction, some with a bit more to think about.
+2968420 The sequel, with more equipment, new places and a base to clean and furnish.
+246900 Clean up after somebody else's action game. Blood everywhere, and a bucket that makes it worse.
+1040200 Cleaning for the mafia. It has a story, music and quite a lot of cash lying around.
+1190970 Clean, paint and furnish houses in the order that you like.
+2240080 A tiny boat that soaks up oil and pulls out rubbish. About an hour long, and very gentle.
+1644940 Underwater cleaning on a small planet with a cute creature to raise.
+1629520 No dirt, only untidy objects. Put them in the right order while a cat tries to ruin it.
+
+= house-flipper | 613100 | House Flipper | renovating houses at my own pace
++ House Flipper is a to-do list you actually want to finish. If you are out of houses, these offer other rooms, other jobs and other kinds of order.
+1190970 Cleaner tools, better light and a sandbox for building your own houses.
+1290000 Only the cleaning, but perfected. No furniture, no budget and no stress.
+1214470 Renovate hotel rooms with many more small steps, such as removing old wallpaper by hand.
+1009560 You are the landlord too: furnish flats, choose tenants and go to open days.
+1135690 Take a life out of boxes, move by move. Short, and surprisingly emotional.
+2198150 No goals at all. Draw walls and towers, and the game adds ivy and windows.
+1149620 Repair an old petrol station and then run it. More business, more sand.
+
+= dave-the-diver | 1868140 | DAVE THE DIVER | cozy game with fishing and running a restaurant
++ Dave dives by day and serves sushi by night, and something new is added every hour. These share the sea, the double life or the good mood.
+1562430 Fishing with a dark side. Empty your nets before night comes and do not ask the locals too much.
+413150 The model for the daily rhythm: work in the morning, people in the evening, plans for tomorrow.
+1158160 Farm on land and dive to heal a reef. The most similar mix on this page.
+606150 Go into a dungeon at night and sell what you find in your own shop the next day.
+264710 Diving for its own sake, in 3D and with much more fear.
+1599600 Only the restaurant, and only the stress, for up to four people.
+972660 A boat you keep extending, passengers to cook for and a story about saying goodbye. Same busy days, softer heart.

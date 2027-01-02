@@ -1,0 +1,164 @@
+= dusuk-sistem-oyunlari | Düşük sistemli bilgisayarlar için güzel oyunlar | eski laptopumda çalışacak güzel oyun | games-for-low-end-pc
+? ram<=4
++ Eski bir laptop oyunun sonu değil. Aşağıdaki oyunların hepsi Steam sayfasında en fazla 4 GB bellek istiyor ve hiçbiri "idare eder" diye oynanacak oyun değil.
+413150 Her bilgisayarda açılır ve bütün kışı doldurur. Türkçe dil desteği de var.
+620 2011'in bilgisayarları için yapıldı, bulmacaları hâlâ en iyiler arasında.
+391540 Küçücük bir pencere, kocaman bir hikâye. Bu sayfa açılıyorsa o da açılır.
+294100 Dosyası küçük, içinden çıkan hikâye büyük. Kolonin çok kalabalıklaşınca yavaşlar sadece.
+250900 Küçük odalarda bitmeyen turlar. Kolla daha rahat.
+590380 Sıra tabanlı, yani düşünmek için vaktin var. Touchpad ile bile oynanır.
+1794680 Ekranda yüzlerce düşman, sistemde neredeyse hiç yük yok.
+1092790 Sırlarla dolu bir kart oyunu. Hızlı bilgisayar değil, merak istiyor.
+239030 Sınır kapısında pasaport kontrolü. Basit görünüyor, akıldan çıkmıyor.
+504230 Zor ama adil bir platform oyunu. Ekran kartı değil, sabır lazım.
+
+= 2-gb-ram-oyunlari | 2 GB RAM ile çalışan oyunlar | 2 GB RAM'li bilgisayarda açılacak oyun | games-for-2-gb-ram
+? ram<=2
++ 2 GB bellekte tarayıcı bile ağır bir programdır. Bu oyunlar Steam'de en az 2 GB veya daha azını istiyor. Başlamadan önce açık olan her şeyi kapat.
+391540 2 GB istiyor, başka da bir şey istemiyor. Hakkında hiçbir şey okumadan oyna.
+400 İki üç saatlik kusursuz bulmacalar. Türkçe altyazısı var.
+3590 Annenle babanın da seveceği kule savunması.
+40800 Saf refleks. Öldüğün an yeniden başlıyorsun, bilgisayar yorulmaya vakit bulamıyor.
+288160 Fareyle açtığın güzel bir bulmaca kutusu. Bir akşamda biter.
+239820 80'lerde garajda kurduğun oyun stüdyosunu büyütüyorsun.
+274170 Hızlı, gürültülü, acımasız. İki boyutlu olduğu için akıcı.
+22380 2010'dan koca bir çöl ve çok iyi yazılmış görevler. Başlamadan önce topluluğun düzeltme modlarını kur.
+1948280 Köylüler, ağaçlar ve canavarlar masadaki kartlar. Bırakması zor.
+500 Zombilere karşı dört kişi. İkincisinden de hafif.
+
+= turkce-destekli-hikayeli-oyunlar | Türkçe destekli hikâyeli oyunlar | Türkçe altyazılı, hikâyesi çok iyi oyun
+? turkish
++ Hikâye oyununda her cümleyi anlamak istersin. Buradaki oyunların hepsinde Steam, resmî Türkçe dil desteği gösteriyor. Yama aramana gerek yok.
+292030 Yan görevleri bile başka oyunların ana hikâyesinden iyi. Yüz saatin varsa buradan başla.
+632470 Türkçe oynanabilen en zengin metinlerden biri. Dövüş yok, kafanın içindeki seslerle tartışmak var.
+1222140 Bir film gibi, ama filmi sen yönetiyorsun. Üç karakterin hepsi yarı yolda ölebilir.
+1086940 Yüzlerce saatlik bir rol yapma oyunu, tamamı Türkçe metinle. Arkadaşlarla da oynanıyor.
+1903340 Bir ressam her yıl bir sayı siliyor, siz de onu durdurmaya gidiyorsunuz. Sıra tabanlı ama refleks istiyor.
+2592160 Eski bir süper kahraman çağrı merkezinde çalışıyor. Komik, kısa bölümler halinde bir dizi gibi.
+753640 Yirmi iki dakikada bir başa dönen küçük bir güneş sistemi. Hakkında ne kadar az bilirsen o kadar iyi.
+1888930 Zor bir yolculuk ve baba kız gibi olan iki insan. Güçlü bilgisayar istiyor.
+206440 Dört saat, dövüş yok, sonunda mendil lazım. Çok eski bilgisayarda bile açılır.
+1593500 Baba oğul hikâyesi ve balta. Tek kesintisiz çekim gibi ilerliyor.
+
+= turkce-destekli-arkadasla-oynanan-oyunlar | Arkadaşlarla oynanacak, Türkçe destekli co-op oyunlar | Türkçe destekli, dört kişi oynanacak co-op oyun
+? turkish coop
++ Grupta İngilizcesi olmayan biri varsa oyun seçmek zorlaşır. Bu oyunların hepsi co-op ve hepsinde Steam, resmî Türkçe dil desteği gösteriyor.
+3241660 Eşyayı kırmadan canavardan kaçırmaya çalışıyorsunuz. En çok bu akşam ne oynasak diyenlere.
+3527290 Her gün değişen bir dağa tırmanıyorsunuz. Kuralı bir dakikada anlatılıyor.
+739630 Hayaletin türünü bulan kazanır, sesi kısılan kaybeder. Dört kişilik korku.
+892970 Haftalar sürecek ortak bir dünya. Köy kurup boss'a gidiyorsunuz.
+413150 Ortak çiftlik. En sakin grup için en iyi seçim.
+550 Yıllardır eskimeyen zombi co-op'u. Zayıf bilgisayarlar da kaldırıyor.
+548430 Dört cüce, dört ayrı iş. Madenden sağ çıkmak takım işi.
+227300 Konvoy kurup yola çıkmak ve telsizde sohbet. Yarış değil, yolculuk.
+242760 Gündüz kulübe, gece yamyam. Hayatta kalma türüne iyi bir giriş.
+1942280 Aynı ekranda da oynanan kısa turlar. Evde iki kol varsa yeter.
+
+= sevgiliyle-oynanacak-oyunlar | Sevgiliyle oynanacak iki kişilik oyunlar | sevgilimle aynı ekranda oynayacağım oyun | couch-co-op-games-for-two
+? local
++ Bir bilgisayar, iki kol, bir koltuk. Bu oyunların hepsi Steam'de aynı ekranda co-op destekliyor ve iki kişiyle de tadı eksilmiyor.
+1426210 Sadece iki kişi için yapıldı ve her bölümde yeni bir şey öğretiyor. İlk seçim bu olsun.
+413150 Bölünmüş ekranda ortak çiftlik. Biriniz sular, öteki madene iner.
+1225570 İple bağlı iki yün bebek. Sakin, kısa ve oyunla arası olmayan için de kolay.
+728880 Dağılan mutfaklarda yemek. Kavga çıkabilir, barışması da güzel.
+1222700 Film gibi bir hapishane kaçışı. İki akşamda biter.
+2001120 It Takes Two'yu bitirdiyseniz sıradaki bu.
+204360 Şövalyeler, komik düşmanlar ve bol tuş basmak.
+252110 Bir uzay gemisi, dört istasyon, iki kişi. Sürekli koşuyorsunuz.
+268910 İkinizin de sabrı varsa: çok zor, çok güzel bosslar.
+35720 Masal gibi çizimler ve fizik bulmacaları. Pazar günü oyunu.
+
+= 5-dolar-alti-oyunlar | 5 doların altında gerçekten iyi oyunlar | 5 dolardan ucuz, çok sevilen oyun | pc-games-under-5-dollars
+? trprice<=5
++ Buradaki oyunların hepsi Steam Türkiye mağazasında indirim beklemeden 5 doların altında. Ucuz diye değil, iyi oldukları için buradalar.
+1794680 Lira başına en çok saat. Tek yaptığın yürümek, gerisi büyüyor.
+3527290 Arkadaş grubu için en ucuz iyi akşam.
+3241660 Canavarlı nakliye şirketi. Dikkatli oldukça daha kötü gidiyor.
+1942280 Altı silahlı patates, yirmi dakikalık turlar.
+2835570 Pompalı tüfekle rus ruleti. On beş dakikası bile yetiyor.
+239820 Kendi oyun stüdyon. Bir bakmışsın gece üç olmuş.
+221910 Anlatıcının sözünü dinle ya da dinleme. İkisi de komik.
+1328840 Çocukların hayal dünyasında, çizgi film gibi bir macera. Yazı okumadan da anlaşılıyor.
+1291340 Denize renkli evler tıklıyorsun. Amaç yok, güzelliği de o.
+1361320 Serinin en iyi bulmaca kutularından biri, Türkçe destekli.
+1046030 Küçük adalara küçük evler. Sakin ve zekice.
+
+= steam-ucretsiz-oyunlar | Steam'de vaktine değen ücretsiz oyunlar | para istemeyen, kazanmak için ödetmeyen oyun | best-free-games-on-steam
+? free
++ Ücretsiz oyun paranı değil vaktini ister. Bunlar yıl boyunca ücretsiz. Bazıları kostüm ya da ek paket satıyor, gereken yerde yazdık.
+440 Dokuz sınıf, yıllardır süren bir topluluk. Para vermeyince hiçbir şey kaybetmiyorsun.
+230410 Uzay ninjalarıyla yüzlerce saat. Paralı birimi başka oyunculardan takasla da alabiliyorsun.
+238960 Türün en derin aksiyon RYO'su. Mağazası görünüm ve depo alanı satıyor.
+319630 Çok iyi bir hikâyenin ilk bölümü. Devamı ücretli.
+1625450 Şaka diye yapıldı, birçok ciddi hayatta kalma oyunundan iyi çıktı.
+304930 Zombi, bloklar ve binlerce topluluk sunucusu. Üs kurup yağmalamanın ne olduğunu para vermeden görürsün.
+582500 İki kişi, iki oda, bir telsiz. Bir iki saatlik bulmaca.
+563560 Takım halinde uzaylı avı. Mağazası bile yok.
+1568590 Hain bulma oyunu, kalabalık grup için. Sesli sohbeti içinde.
+1568400 Bir saatlik, çok güzel çizilmiş bir platform oyunu. Karşılığında hiçbir şey istemiyor.
+
+= dusuk-sistem-korku-oyunlari | Düşük sistemli bilgisayarlar için korku oyunları | zayıf bilgisayarda çalışan korku oyunu | horror-games-for-low-end-pc
+? ram<=6
++ Karanlık bir koridor ve iyi bir ses için pahalı ekran kartı gerekmez. Bu korku oyunları Steam'de en fazla 6 GB bellek istiyor, çoğu çok daha azını.
+238320 Elinde sadece bir kamera var, silah yok. Yatağın altına saklanmanın kitabı.
+214490 Bütün oyun boyunca seni arayan tek bir yaratık. Pahalı görünüyor, eski kartlarda çalışıyor.
+282140 Koşmaktan çok düşündürüyor. Denizin dibinde, aklından çıkmayan bir hikâye.
+274520 Tepeden bakılıyor ve yine de korkutuyor. Gece ne duyduğunu göremiyorsun.
+319510 Otur, kameralara bak, elektriği idare et. Neredeyse hiç sistem istemiyor.
+1262350 Az yer, az mermi ve hüzünlü bir aşk hikâyesi. Eski usul korku.
+555220 1960'ların Tayvan'ında bir okul. Kısa, gerçek olaylardan besleniyor, çok acı.
+304240 Türü başlatan malikânenin çok güzel yenilenmiş hali.
+962400 Beş günde evden kaç. Nine her sesi duyuyor.
+
+= dusuk-sistem-acik-dunya-oyunlari | Düşük sistemli bilgisayarlar için açık dünya oyunları | zayıf bilgisayarda çalışan açık dünya oyunu | open-world-games-for-low-end-pc
+? ram<=4
++ Haritanın büyük olması için oyunun yeni olması gerekmiyor. Bu açık dünyalar Steam'de en fazla 4 GB bellek istiyor.
+307690 Hong Kong, kung fu ve karaoke. GTA sevip bilgisayarı yetmeyene ilk önerimiz.
+22380 Yalanlarla dolu bir çöl. Bu listenin en iyi yazılmış oyunu.
+72850 2011 sürümü, yenisinden hafif ve aynı büyüklükte.
+8190 Tropik ada, kanca ve gereğinden fazla patlama.
+242050 Karayipler, kendi gemin ve denizci şarkıları.
+200260 Küçük ama dopdolu bir şehir. En iyi Batman oyunu.
+264710 Harita yerine okyanus. Ayarları düşür ve dal.
+322330 Her seferinde başka bir ada ve acımasız mevsimler.
+323320 Dev bir bitkiye tırmanıp göğe çıkıyorsun. Küçük, sevimli, çok hafif.
+
+= bir-aksamda-biten-oyunlar | Bir akşamda biten kısa oyunlar | bu akşam başlayıp bitirebileceğim kısa oyun | short-games-to-finish-in-one-evening
+? positive>=90
++ Her oyun bir ay sürmek zorunda değil. Bunlar genelde bir, en fazla iki akşamda bitiyor ve sonu hakkında konuşacak birini arıyorsun.
+1055540 Adanın tepesine çık ya da bilerek kaybol. İkisi de iki saat kadar.
+501300 Evin her odası, aileden birinin son gününü anlatıyor.
+304430 Bir çocuk koşuyor. Nedenini öğrenirsin ya da öğrenmezsin.
+557600 Elle çizilmiş resimler ve birinden ötekine açılan pencereler. Tek kelime yazı yok.
+288160 Bir masa, bir kilitli kutu. İki saat boyunca onu açıyorsun.
+206440 Ölmek üzere olan bir adamın son dileğini anılarında gerçekleştiriyorsun.
+225080 İki kardeş, tek kol. Bunun nedeni oyunun sonunda anlaşılıyor.
+1122720 Motosiklet, kılıç ve kalplerle oynanan bir pop albümü.
+702670 Bir delik olup kasabayı yutuyorsun. Evet, delik.
+
+= rahatlatici-oyunlar | İşten, dersten sonra rahatlatan oyunlar | kafa dinlemelik sakin oyun | cozy-games-on-steam
+? positive>=90
++ Rahatlatıcı oyun kolay oyun demek değil. Kimsenin seni acele ettirmediği, hiçbir şeyin kaybolmadığı oyun demek. Her birinde Steam incelemelerinin en az yüzde 90'ı olumlu.
+1055540 Sevimli hayvanların olduğu bir dağda iki saat. Başlangıç için en iyisi.
+413150 Yapacak iş çok, acelesi yok. Türkçe destekli.
+2198150 Fareyle kale ve bahçe duvarı çiziyorsun. Yanlış yapmak mümkün değil.
+1135690 Kolileri açıp eşyaları yerleştiriyorsun. Bir insanın hayatı ortaya çıkıyor.
+1290000 Kirli bir şeyi tertemiz yapmak. Podcast dinleyenlere birebir.
+2133760 Deniz kenarında küçük bir kitapçı. Her müşteriye bir roman öneriyorsun.
+1177980 Kedisin. Ayakkabı çal, şapka tak, evini bul.
+1455840 Altıgen parçalarla küçük bir ülke döşüyorsun.
+914800 Gece açık bir kafe. Müşterilerin derdini dinleyip kahve yapıyorsun.
+
+= kalabalik-grup-oyunlari | 6 kişi ve üstü oynanacak oyunlar | sekiz arkadaş oynayacağımız eğlenceli oyun | pc-games-for-6-or-more-players
+? multi
++ Çoğu co-op oyun dört kişide duruyor ve biri hep izlemek zorunda kalıyor. Bunlar en az altı kişiyi birlikte alıyor.
+945360 Aynı odada on beş kişiye kadar. Kavga garantili.
+1568590 Aynı fikrin ücretsiz ve daha çok rollü hali. Sesli sohbet içinde.
+1509960 Sekiz kişiye kadar. Tek bir kişi dalıp gidince hepiniz kaybediyorsunuz.
+892970 Bir sunucuda on Viking. Herkesin evi olan bir köy kurun.
+602960 Denizaltında herkesin bir görevi var: kaptan, doktor, tamirci.
+431240 On iki kişiye kadar mini golf. Son delikte bağırış serbest.
+880940 Tuzaklı bir masa oyunu, sekiz kişiye kadar.
+1483870 Çiz ve tahmin et. Ne kadar kötüyse o kadar komik.
+477160 Sekiz lastik adam, bir bulmaca, sıfır koordinasyon.
+774861 Karda sekiz kişi, ikisi yalan söylüyor.

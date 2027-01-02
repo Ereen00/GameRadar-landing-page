@@ -1,371 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-page="home_en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GameSeek — AI Game Finder</title>
-  <meta name="description" content="GameSeek uses AI to help you discover your next favorite game. Hardware-aware recommendations and Steam sale alerts." />
-  <meta property="og:title" content="GameSeek: PC game finder" />
-  <meta property="og:description" content="Describe the game you want in your own words. Free PC games, Steam deals and games your PC can run. Free on Google Play." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://gameseek-landing-page.vercel.app/" />
-  <meta property="og:image" content="https://gameseek-landing-page.vercel.app/rooms/logo.png" />
-  <meta name="twitter:card" content="summary" />
-  <link rel="canonical" href="https://gameseek-landing-page.vercel.app/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300ffa3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            display: ['Space Grotesk', 'Inter', 'sans-serif'],
-          },
-          colors: {
-            ink: {
-              900: '#06070b',
-              800: '#0b0d14',
-              700: '#11131c',
-              600: '#181b27',
-              500: '#222637',
-            },
-            neon: {
-              green: '#00ffa3',
-              cyan: '#22d3ee',
-              violet: '#a855f7',
-              pink: '#ec4899',
-            },
-          },
-          boxShadow: {
-            glow: '0 0 40px -10px rgba(0,255,163,0.45)',
-            'glow-violet': '0 0 40px -10px rgba(168,85,247,0.5)',
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    html { scroll-behavior: smooth; }
-    body {
-      background:
-        radial-gradient(1200px 600px at 80% -10%, rgba(168,85,247,0.18), transparent 60%),
-        radial-gradient(900px 500px at -10% 20%, rgba(34,211,238,0.15), transparent 60%),
-        radial-gradient(700px 400px at 50% 110%, rgba(0,255,163,0.12), transparent 60%),
-        #06070b;
-    }
-    .grid-bg {
-      background-image:
-        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-      background-size: 48px 48px;
-      mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
-      -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
-    }
-    .gradient-text {
-      background: linear-gradient(120deg, #00ffa3 0%, #22d3ee 45%, #a855f7 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-    .glass {
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
-      border: 1px solid rgba(255,255,255,0.08);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-    .feature-card { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-    .feature-card:hover { transform: translateY(-4px); border-color: rgba(0,255,163,0.35); box-shadow: 0 10px 40px -15px rgba(0,255,163,0.35); }
-    details > summary { list-style: none; cursor: pointer; }
-    details > summary::-webkit-details-marker { display: none; }
-    details[open] .faq-icon { transform: rotate(45deg); }
-    .faq-icon { transition: transform .2s ease; }
-    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
-    .float { animation: float 6s ease-in-out infinite; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GameSeek: find your next PC game in one sentence</title>
+<meta name="description" content="Say what you feel like playing and get PC and Mac games that fit, with a reason for each, the price in your country and a check against your PC. Free for Android.">
+<link rel="canonical" href="https://gameseek-landing-page.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://gameseek-landing-page.vercel.app/">
+<link rel="alternate" hreflang="tr" href="https://gameseek-landing-page.vercel.app/tr">
+<link rel="alternate" hreflang="x-default" href="https://gameseek-landing-page.vercel.app/">
+<meta property="og:title" content="GameSeek: find your next PC game in one sentence">
+<meta property="og:description" content="Say what you feel like playing and get PC and Mac games that fit, with a reason for each, the price in your country and a check against your PC. Free for Android.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GameSeek">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://gameseek-landing-page.vercel.app/">
+<meta property="og:image" content="https://gameseek-landing-page.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B17">
+<link rel="icon" href="/assets/icon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="/rooms/logo.png">
+<style>*{box-sizing:border-box}:root{--bg:#0B0B17;--card:#15152a;--line:#2b2b4b;--text:#F4F4FA;--dim:#B4B4CC;--pri:#6C5CE7;--lite:#A79DFF;--cyan:#12C8FF;--hot:#FF7A59;--ok:#54D98C}html{color-scheme:dark;-webkit-text-size-adjust:100%;scroll-padding-top:16px}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}img,svg{max-width:100%;height:auto;display:block}a{color:var(--lite);text-underline-offset:3px}h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance;margin:0}h1{font-size:clamp(31px,7.6vw,52px);font-weight:800}h2{font-size:clamp(23px,4.6vw,31px);font-weight:750}h3{font-size:20px}p{margin:0 0 14px}:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#111;padding:10px 14px;z-index:9}.wrap{max-width:1080px;margin:auto;padding:0 20px}.top{display:flex;align-items:center;gap:22px;min-height:64px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--text);text-decoration:none;margin-right:auto}.brand img{border-radius:9px}.top nav{display:flex;gap:20px}.top nav a{color:var(--dim);text-decoration:none;font-size:16px;padding:8px 0}.top nav a:hover{color:var(--text)}.mini{background:#fff;color:#101020;font-weight:750;font-size:15px;text-decoration:none;border-radius:10px;padding:10px 14px;white-space:nowrap}.get{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#101020;text-decoration:none;font-weight:800;font-size:19px;line-height:1.15;border-radius:14px;padding:14px 22px;min-height:58px}.get svg{width:26px;height:26px;flex:none}.get:hover,.mini:hover{background:#e6e4ff}.note{font-size:15px;color:var(--dim)}.q{display:inline-block;background:linear-gradient(90deg,#6C5CE7,#2B7FE0);color:#fff;border-radius:18px 18px 4px 18px;padding:12px 17px;font-weight:600;line-height:1.35}.hero{display:grid;gap:30px;padding:18px 0 34px}.hero .sub{font-size:19px;color:var(--dim);margin:16px 0 22px;max-width:33em}.hero .note{margin:12px 0 0}.phone{border:1px solid #34345a;border-radius:30px;padding:7px;background:#05050d;width:min(300px,80vw);margin:auto;overflow:hidden}.phone img{border-radius:24px;width:100%}.qr{display:none}.sec{padding:38px 0}.sec>.lead,.lead{color:var(--dim);max-width:40em;margin:12px 0 0}.ans{display:grid;gap:30px;margin-top:26px}.covers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.covers img{border-radius:10px;aspect-ratio:460/215;object-fit:cover;width:100%;background:var(--card)}.covers span{display:block;font-size:14px;line-height:1.3;color:var(--dim);margin-top:6px}.rows{display:grid;gap:44px;margin-top:28px}.row2{display:grid;gap:20px;align-items:center}.links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;color:var(--text);font-size:16px;line-height:1.35}.links a:hover{border-color:var(--lite)}details{border-top:1px solid var(--line);padding:4px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:13px 0;min-height:48px}details p{color:var(--dim);max-width:44em}.crumb{font-size:15px;color:var(--dim);padding:8px 0 14px}.crumb a{color:var(--dim)}.art .intro{font-size:18px;color:#DADAE8;max-width:40em;margin:16px 0 0}.meta{font-size:15px;color:var(--dim);margin:14px 0 0}.tablebox{overflow-x:auto;margin:26px 0 8px;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}th,td{text-align:left;padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}thead th{border-top:0;color:var(--dim);font-weight:600;white-space:nowrap}tbody th{font-weight:650;min-width:130px}td{white-space:nowrap}.g{padding:30px 0;border-top:1px solid var(--line)}.g:first-of-type{border-top:0}.g .pic{width:100%;aspect-ratio:460/215;object-fit:cover;border-radius:14px;background:var(--card)}.g h2{margin:16px 0 8px;font-size:25px}.g p{max-width:40em}.facts{display:flex;flex-wrap:wrap;gap:5px 18px;margin:0 0 12px;padding:0;list-style:none;font-size:15px;color:var(--dim)}.facts b{color:var(--text);font-weight:650}.facts .price b{color:var(--ok)}.ask{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin:26px 0}.ask h2{font-size:22px;margin:16px 0 6px}.ask p{color:var(--dim)}.ask .q{margin-left:auto}.free{display:grid;gap:22px;margin:26px 0 0}.fg{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.fg img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#1c1c33}.fg h2{font-size:20px}.fg div{padding:14px 16px 18px;flex:1;display:flex;flex-direction:column}.fg p{margin:6px 0 14px;color:var(--dim);font-size:16px;flex:1}.fg s{color:var(--dim)}.btn{display:inline-block;align-self:flex-start;background:var(--pri);color:#fff;text-decoration:none;font-weight:700;border-radius:11px;padding:11px 17px}.btn:hover{background:#7d6ff0}.hint{display:block;background:#1d1d3b;color:var(--text);text-align:center;padding:10px 16px;font-size:16px}footer{border-top:1px solid var(--line);margin-top:46px;padding:26px 0 110px;color:var(--dim);font-size:15px}footer a{color:var(--dim);display:inline-block;padding:5px 0}footer .fl{display:flex;flex-wrap:wrap;gap:2px 20px;margin-bottom:14px}.bar{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;background:#1a1a35;border-top:1px solid #3a3a66;padding:10px 8px calc(10px + env(safe-area-inset-bottom)) 14px;transform:translateY(110%);visibility:hidden}.bar.on{transform:none;visibility:visible}.bar img{border-radius:10px;flex:none}.bar span{flex:1;font-size:15px;line-height:1.25;min-width:0}.bar span b{display:block;font-size:16px}.bar button{background:none;border:0;color:var(--dim);font-size:24px;line-height:1;width:44px;height:44px;cursor:pointer}@media (max-width:759px){.top nav{display:none}.ask .get{width:100%;justify-content:center}.hero .get{width:100%;justify-content:center}}@media (min-width:760px){.hero{grid-template-columns:1.15fr .85fr;align-items:center;padding:34px 0 46px;gap:50px}.ans,.free{grid-template-columns:repeat(3,1fr)}.row2{grid-template-columns:300px 1fr;gap:54px}.g{display:grid;grid-template-columns:320px 1fr;gap:0 26px;align-items:start}.g h2{margin-top:0}.bar{display:none}footer{padding-bottom:50px}}@media (min-width:760px) and (pointer:fine){.qr{display:flex;align-items:center;gap:16px;margin-top:22px;color:var(--dim);font-size:15px;line-height:1.4;max-width:380px}.qr img{width:112px;height:112px;background:#fff;border-radius:12px;flex:none}}@media (prefers-reduced-motion:no-preference){.bar{transition:transform .25s ease-out}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GameSeek","operatingSystem":"Android","applicationCategory":"EntertainmentApplication","description":"Say what you feel like playing and get PC and Mac games that fit, with a reason for each, the price in your country and a check against your PC. Free for Android.","inLanguage":"en","url":"https://gameseek-landing-page.vercel.app/","image":"https://gameseek-landing-page.vercel.app/rooms/logo.png","installUrl":"https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar","offers":{"@type":"Offer","price":0,"priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does GameSeek cost?","acceptedAnswer":{"@type":"Answer","text":"The app is free and shows ads. You start with five AI searches. After that you can hold two and get one back every hour, or earn more by watching a short ad. GameSeek Pro is optional and removes the ads and the limit."}},{"@type":"Question","name":"Is there an iPhone version?","acceptedAnswer":{"@type":"Answer","text":"Not yet. The app is for Android only at the moment. On an iPhone or a computer you can use the lists, the free games page and the game wheel on this website."}},{"@type":"Question","name":"Where do the suggestions come from?","acceptedAnswer":{"@type":"Answer","text":"From a catalogue of more than 10,000 PC and Mac games on Steam. An AI chooses from it and explains its choice. It can be wrong about a detail, so have a look at the trailer and the store page before you buy."}},{"@type":"Question","name":"How does it know if my PC can run a game?","acceptedAnswer":{"@type":"Answer","text":"You choose your graphics card, processor and memory from a list. The app compares them with the minimum requirements on Steam. That is a good guide, but not a promise about frame rates."}},{"@type":"Question","name":"Which languages does it speak?","acceptedAnswer":{"@type":"Answer","text":"The app itself is available in 15 languages, and the AI answers in the language of your question."}}]}</script>
+<script src="/rooms/source.js?v=be8d18d7" defer></script>
 </head>
-<body class="font-sans text-slate-200 antialiased">
-
-  <!-- NAV -->
-  <header class="sticky top-0 z-40 backdrop-blur-md bg-ink-900/60 border-b border-white/5">
-    <nav class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5">
-        <img src="/rooms/logo.png" alt="GameSeek" class="w-9 h-9 rounded-xl object-cover" />
-        <span class="font-display text-lg font-bold tracking-tight">Game<span class="text-neon-green">Seek</span></span>
-      </a>
-      <div class="hidden md:flex items-center gap-8 text-sm text-slate-300">
-        <a href="#features" class="hover:text-white transition">Features</a>
-        <a href="/play" class="hover:text-white transition">Play with friends</a>
-        <a href="#faq" class="hover:text-white transition">FAQ</a>
-        <a href="#contact" class="hover:text-white transition">Contact</a>
-      </div>
-      <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 transition text-sm">
-        Get in touch
-      </a>
-    </nav>
-  </header>
-
-  <!-- HERO -->
-  <section class="relative overflow-hidden">
-    <div class="absolute inset-0 grid-bg pointer-events-none"></div>
-    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-20 pb-24 sm:pt-28 sm:pb-32 text-center">
-      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-slate-300 mb-6">
-        <span class="w-1.5 h-1.5 rounded-full bg-neon-green animate-pulse"></span>
-        Powered by AI · Free on Google Play
-      </div>
-
-      <div class="mx-auto mb-8 float">
-        <img src="/rooms/logo.png" alt="GameSeek" class="mx-auto w-20 h-20 sm:w-24 sm:h-24 rounded-3xl object-cover shadow-glow border border-white/10" />
-      </div>
-
-      <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.05]">
-        The Future of <br class="hidden sm:block"/>
-        <span class="gradient-text">Game Discovery</span> is Here
-      </h1>
-      <p class="mt-6 max-w-2xl mx-auto text-base sm:text-lg text-slate-400">
-        GameSeek uses AI to find your next favorite game. Describe what you want in plain language, match it to your hardware, and never miss a Steam sale again.
-      </p>
-
-      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-        <a data-play href="https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-white text-ink-900 font-semibold hover:bg-slate-100 transition shadow-glow">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 512 512">
-            <path fill="#4285F4" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3L303.6 256 47 0z"/>
-            <path fill="#34A853" d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1z"/>
-            <path fill="#EA4335" d="M104.6 499 325.3 277.7l60.1 60.1L104.6 499z"/>
-            <path fill="#FBBC04" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/>
-          </svg>
-          <span class="text-left leading-tight"><span class="block text-[10px] font-medium opacity-70">GET IT ON</span>Google Play</span>
-        </a>
-        <button type="button" data-store="appStore" class="store-btn inline-flex items-center gap-2.5 px-6 py-3 rounded-xl glass hover:bg-white/10 transition font-semibold text-white">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-          <span class="text-left leading-tight"><span class="block text-[10px] font-medium opacity-70">Coming soon to the</span>App Store</span>
-        </button>
-      </div>
-
-      <p class="mt-6 text-sm text-slate-400">Playing with friends tonight? <a href="/play" class="text-neon-green font-semibold hover:underline">Let one wheel pick the game</a>, right in the browser.</p>
-
-      <div class="mt-14 flex items-center justify-center gap-8 text-xs text-slate-500">
-        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> AI-Powered</div>
-        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Hardware Aware</div>
-        <div class="flex items-center gap-2"><svg class="w-4 h-4 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Sale Alerts</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section id="features" class="relative py-20 sm:py-28">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Built for <span class="gradient-text">real gamers</span></h2>
-        <p class="mt-3 text-slate-400">Three powerful features that turn endless scrolling into instant discovery.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-5">
-        <!-- AI Discovery -->
-        <div class="feature-card glass rounded-2xl p-7">
-          <div class="w-11 h-11 rounded-xl bg-neon-green/10 border border-neon-green/30 flex items-center justify-center mb-5">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2a4 4 0 0 1 4 4v0a4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4Z"/>
-              <path d="M5 22a7 7 0 0 1 14 0"/>
-              <path d="M19 4l1.5 1.5M4 19l-1.5 1.5M20.5 18.5L19 20M3.5 4.5 5 6"/>
-            </svg>
-          </div>
-          <h3 class="font-display text-xl font-semibold mb-2">AI Discovery</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Describe the game you want in your own words — "cozy farming with mystery" or "fast-paced roguelike under 10 hours" — and let the AI surface perfect matches.</p>
-        </div>
-
-        <!-- Hardware Compatibility -->
-        <div class="feature-card glass rounded-2xl p-7">
-          <div class="w-11 h-11 rounded-xl bg-neon-cyan/10 border border-neon-cyan/30 flex items-center justify-center mb-5">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="3" width="20" height="14" rx="2"/>
-              <path d="M8 21h8M12 17v4"/>
-              <path d="M7 8h10M7 12h6"/>
-            </svg>
-          </div>
-          <h3 class="font-display text-xl font-semibold mb-2">Hardware Compatibility</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Match games to your PC or Mac with our tier-based compatibility system. No more guessing whether your rig can handle the next big release.</p>
-        </div>
-
-        <!-- Sale Alerts -->
-        <div class="feature-card glass rounded-2xl p-7">
-          <div class="w-11 h-11 rounded-xl bg-neon-violet/10 border border-neon-violet/30 flex items-center justify-center mb-5">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/>
-              <path d="M10 21a2 2 0 0 0 4 0"/>
-            </svg>
-          </div>
-          <h3 class="font-display text-xl font-semibold mb-2">Sale Alerts</h3>
-          <p class="text-slate-400 text-sm leading-relaxed">Track Steam discounts on your wishlist and get instant notifications the moment a game drops in price. Never overpay again.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PLAY WITH FRIENDS -->
-  <section id="friends" class="relative py-10 sm:py-14">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8">
-      <div class="glass rounded-3xl p-8 sm:p-12 grid md:grid-cols-2 gap-10 items-center">
-        <div>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold">What do we <span class="gradient-text">all play tonight?</span></h2>
-          <p class="mt-4 text-slate-400 leading-relaxed">Send one link to your friends. Everyone adds their PC, budget and Steam library, GameSeek finds games the whole group can run, and the same wheel stops on one game on every screen.</p>
-          <div class="mt-7 flex flex-col sm:flex-row gap-3">
-            <a href="/play" class="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-gradient-to-r from-neon-green to-neon-cyan text-ink-900 font-semibold hover:opacity-90 transition">Start a room</a>
-            <span class="self-center text-sm text-slate-500">Free, no sign-up, up to 8 friends</span>
-          </div>
-        </div>
-        <img src="/rooms/og.png" alt="The GameSeek wheel: weakest PC, lowest budget, everyone's Steam library, one game" class="rounded-2xl border border-white/10 w-full" loading="lazy" width="1200" height="630" />
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="relative py-20 sm:py-28">
-    <div class="max-w-3xl mx-auto px-5 sm:px-8">
-      <div class="text-center mb-12">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Frequently Asked <span class="gradient-text">Questions</span></h2>
-        <p class="mt-3 text-slate-400">Everything you need to know about GameSeek.</p>
-      </div>
-
-      <div class="space-y-3">
-        <details class="glass rounded-xl px-5 py-4 group">
-          <summary class="flex items-center justify-between gap-4">
-            <span class="font-medium text-base">How do hearts work?</span>
-            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
-          </summary>
-          <p class="mt-4 text-slate-400 text-sm leading-relaxed">You start with <strong class="text-slate-200">2 hearts</strong>. Each AI search consumes one heart. Hearts automatically refill at a rate of <strong class="text-slate-200">1 heart per hour</strong>, so you can always come back for more discoveries. Want unlimited searches? Upgrade to Premium.</p>
-        </details>
-
-        <details class="glass rounded-xl px-5 py-4 group">
-          <summary class="flex items-center justify-between gap-4">
-            <span class="font-medium text-base">What are the benefits of Premium?</span>
-            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
-          </summary>
-          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Premium unlocks <strong class="text-slate-200">unlimited AI searches</strong> (no more waiting for hearts to refill) and a completely <strong class="text-slate-200">ad-free experience</strong>. Focus on what matters — finding great games — without any interruptions.</p>
-        </details>
-
-        <details class="glass rounded-xl px-5 py-4 group">
-          <summary class="flex items-center justify-between gap-4">
-            <span class="font-medium text-base">How to restore purchases?</span>
-            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
-          </summary>
-          <p class="mt-4 text-slate-400 text-sm leading-relaxed">Open the app and tap the <strong class="text-slate-200">Settings</strong> menu, then select <strong class="text-slate-200">"Restore Purchases"</strong>. Your previous Premium subscription will be reactivated automatically as long as you're signed into the same Google Play account used for the original purchase.</p>
-        </details>
-
-        <details class="glass rounded-xl px-5 py-4 group">
-          <summary class="flex items-center justify-between gap-4">
-            <span class="font-medium text-base">How can I contact support?</span>
-            <span class="faq-icon w-7 h-7 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neon-green text-lg leading-none">+</span>
-          </summary>
-          <p class="mt-4 text-slate-400 text-sm leading-relaxed">We're here to help. Reach our team anytime via email at <a href="mailto:lisowuapp@gmail.com" class="text-neon-green hover:underline">lisowuapp@gmail.com</a> and we'll respond as quickly as possible.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="relative py-20 sm:py-28">
-    <div class="max-w-3xl mx-auto px-5 sm:px-8">
-      <div class="glass rounded-3xl p-8 sm:p-12 text-center shadow-glow-violet">
-        <div class="inline-flex w-12 h-12 rounded-2xl bg-neon-violet/15 border border-neon-violet/30 items-center justify-center mb-5">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-neon-violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="2"/>
-            <path d="m22 7-10 5L2 7"/>
-          </svg>
-        </div>
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Get in <span class="gradient-text">Touch</span></h2>
-        <p class="mt-3 text-slate-400 max-w-md mx-auto">Have a question, feedback, or feature idea? We'd love to hear from you — or hop into our community.</p>
-        <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
-          <a href="mailto:lisowuapp@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-neon-green to-neon-cyan text-ink-900 font-semibold hover:opacity-90 transition">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="4" width="20" height="16" rx="2"/>
-              <path d="m22 7-10 5L2 7"/>
-            </svg>
-            lisowuapp@gmail.com
-          </a>
-          <button type="button" data-store="discord" class="store-btn inline-flex items-center gap-2.5 px-6 py-3 rounded-xl glass hover:bg-white/10 transition font-semibold text-white">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#5865F2]" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.369a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
-            Join our Discord
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-white/5 mt-10">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-2.5">
-        <img src="/rooms/logo.png" alt="GameSeek" class="w-8 h-8 rounded-lg object-cover" />
-        <span class="text-sm text-slate-400">© 2026 GameSeek. All rights reserved.</span>
-      </div>
-      <div class="flex items-center gap-6 text-sm text-slate-400">
-        <a href="https://mewing-conifer-7fe.notion.site/Privacy-Policy-33404abdc779804fab41c367c4dc06d4" target="_blank" rel="noopener" class="hover:text-white transition">App Privacy</a>
-        <a href="/rooms-privacy" class="hover:text-white transition">Website Privacy</a>
-        <a href="https://mewing-conifer-7fe.notion.site/Terms-of-Service-33404abdc77980b799a1cc44422cc1c7" target="_blank" rel="noopener" class="hover:text-white transition">Terms of Service</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- COMING SOON TOAST -->
-  <div id="coming-soon-toast" class="fixed inset-x-0 bottom-6 z-50 flex justify-center px-4 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
-    <div class="glass rounded-2xl px-5 py-4 flex items-center gap-3 shadow-glow max-w-sm pointer-events-auto">
-      <span class="flex-none w-9 h-9 rounded-xl bg-neon-green/15 border border-neon-green/30 flex items-center justify-center">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-neon-green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-      </span>
-      <div>
-        <p class="font-semibold text-sm text-white">Coming soon</p>
-        <p id="coming-soon-msg" class="text-xs text-slate-400">This app isn't available on the store just yet — stay tuned!</p>
-      </div>
-    </div>
-  </div>
-
-  <script src="store-links.js"></script>
-  <script src="/rooms/source.js"></script>
-  <script>
-    (function () {
-      var links = window.STORE_LINKS || {};
-      var messages = {
-        appStore: 'GameSeek isn’t on the App Store just yet — stay tuned!',
-        googlePlay: 'GameSeek isn’t on Google Play just yet — stay tuned!',
-        discord: 'Our Discord server isn’t live yet — stay tuned!',
-      };
-
-      function isReady(url) {
-        return typeof url === 'string'
-          && url.trim() !== ''
-          && url.trim().toUpperCase().indexOf('PLACEHOLDER') !== 0;
-      }
-
-      var toast = document.getElementById('coming-soon-toast');
-      var msg = document.getElementById('coming-soon-msg');
-      var hideTimer;
-
-      function showToast(text) {
-        msg.textContent = text;
-        toast.classList.remove('opacity-0', 'translate-y-3');
-        clearTimeout(hideTimer);
-        hideTimer = setTimeout(function () {
-          toast.classList.add('opacity-0', 'translate-y-3');
-        }, 3500);
-      }
-
-      document.querySelectorAll('.store-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var key = btn.getAttribute('data-store');
-          var url = links[key];
-          if (isReady(url)) {
-            window.open(url, '_blank', 'noopener');
-          } else {
-            showToast(messages[key] || 'Coming soon — stay tuned!');
-          }
-        });
-      });
-    })();
-  </script>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="brand" href="/"><img src="/assets/icon-64.png" alt="" width="36" height="36">GameSeek</a>
+<nav aria-label="GameSeek"><a href="/free-pc-games">Free games</a><a href="/games">Game lists</a><a href="/play">Play with friends</a></nav>
+</header>
+<main id="main" class="wrap">
+<section class="hero"><div><h1>Say what you feel like playing. Get games that fit.</h1><p class="sub">GameSeek turns one sentence into a short list of PC and Mac games, tells you why each one fits and shows what it costs in your country.</p><a class="get" data-play id="get" href="https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar&amp;referrer=utm_source%3Dweb%26utm_medium%3Droom%26utm_campaign%3Dhome_en"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#4285F4" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3L303.6 256 47 0z"/><path fill="#34A853" d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1z"/><path fill="#EA4335" d="M104.6 499 325.3 277.7l60.1 60.1L104.6 499z"/><path fill="#FBBC04" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/></svg>Get it on Google Play</a><p class="note">Free Android app with ads. You start with 5 searches, then get one back every hour.</p><div class="qr"><img data-qr src="/assets/qr/web.svg" alt="QR code that opens GameSeek on Google Play" width="112" height="112" loading="lazy"><span>On a computer? Point your phone's camera here to open GameSeek on Google Play.</span></div></div><div class="phone"><img src="/assets/app-answer.webp" alt="GameSeek on a phone: the question &quot;cozy co-op game to play with my partner&quot; and the first answers, Luma Island and Roots of Pacha" width="600" height="1367" fetchpriority="high" decoding="async"></div></section>
+<section class="sec"><h2>Three questions, three real answers</h2><p class="lead">We typed these into the app. Nobody has to know a genre name or tick thirty boxes.</p><div class="ans"><div><span class="q">cozy co-op game to play with my partner</span><div class="covers"><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408820/e65ffd9fbf0e49f9db54b74f795db641ae6a4aa7/header.jpg?t=1796216253" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Luma Island</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245560/fb243da1a884f5ae805d4cd09aed4714728af7c7/header.jpg?t=1797850444" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Roots of Pacha</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918500/ecb791ae3021a1e47ebc63269d878db0ae8052cc/header.jpg?t=1789613573" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Cozy Island</span></div></div></div>
+<div><span class="q">a lonely snowy survival game</span><div class="covers"><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/305620/6c82ea1073946b0e83974a0ae6bd9d29d93911f9/header.jpg?t=1792088805" alt="" width="460" height="215" loading="lazy" decoding="async"><span>The Long Dark</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/706020/header.jpg?t=1602757610" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Fade to Silence</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254990/693eff202c061aaecba330b44d76485a672bea97/header.jpg?t=1796976740" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Permafrost</span></div></div></div>
+<div><span class="q">a rainy detective story I can finish in one weekend</span><div class="covers"><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/370910/header.jpg?t=1726577236" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Kathy Rain</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865610/header.jpg?t=1776068127" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Tails Noir</span></div><div><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/770390/header.jpg?t=1783002845" alt="" width="460" height="215" loading="lazy" decoding="async"><span>Draugen</span></div></div></div></div></section>
+<section class="sec"><h2>Paid games that are free today</h2><p class="lead">Epic Games, GOG and Steam give away full games, usually for a few days. The app and this site show which ones, and until when.</p><div class="free" id="freeNow" data-href="/free-pc-games" hidden></div><ul class="links"><li><a href="/free-pc-games">All free PC games right now</a></li></ul></section>
+<section class="sec"><div class="rows"><div class="row2"><div class="phone"><img src="/assets/app-prices.webp" alt="Answers in GameSeek with the sale price of The Long Dark and Fade to Silence" width="600" height="929" loading="lazy" decoding="async"></div><div><h2>The price and your PC are part of the answer</h2><p class="lead">Every suggestion shows its current Steam price and discount for your country. Pick your graphics card, processor and memory once, and one switch hides the games that ask for more.</p></div></div>
+<div class="row2"><div class="phone"><img src="/assets/app-free.webp" alt="The Explore screen in GameSeek with the section Free to keep right now" width="600" height="1045" loading="lazy" decoding="async"></div><div><h2>Free games and discounts in one place</h2><p class="lead">The Explore screen starts with the paid games you can keep for free today and goes on with the biggest discounts. On a game's page you also see other stores, where we know their price. (Picture from December 2026.)</p></div></div></div></section>
+<section class="sec"><h2>Four friends, no idea what to play?</h2><p class="lead">Open a room in the browser, send the link and let everybody add games. The wheel picks one that fits the whole group. No app and no account needed.</p><ul class="links"><li><a href="/play">Open a room</a></li></ul></section>
+<section class="sec"><h2>Lists we wrote for this site</h2><p class="lead">One reason per game, normal prices and real requirements, so you can decide without opening ten tabs.</p><ul class="links"><li><a href="/best/games-for-low-end-pc">Good games for a low-end PC</a></li><li><a href="/best/co-op-games-under-10-dollars">Co-op games under $10</a></li><li><a href="/best/couch-co-op-games-for-two">Couch co-op games for two</a></li><li><a href="/best/short-games-to-finish-in-one-evening">Short games you can finish in one evening</a></li><li><a href="/games-like/stardew-valley">Games like Stardew Valley</a></li><li><a href="/games-like/hades">Games like Hades</a></li><li><a href="/games-like/skyrim">Games like The Elder Scrolls V: Skyrim</a></li><li><a href="/games-like/phasmophobia">Games like Phasmophobia</a></li><li><a href="/games">All lists</a></li></ul></section>
+<section class="sec"><h2>Questions</h2><div style="margin-top:16px"><details><summary>What does GameSeek cost?</summary><p>The app is free and shows ads. You start with five AI searches. After that you can hold two and get one back every hour, or earn more by watching a short ad. GameSeek Pro is optional and removes the ads and the limit.</p></details>
+<details><summary>Is there an iPhone version?</summary><p>Not yet. The app is for Android only at the moment. On an iPhone or a computer you can use the lists, the free games page and the game wheel on this website.</p></details>
+<details><summary>Where do the suggestions come from?</summary><p>From a catalogue of more than 10,000 PC and Mac games on Steam. An AI chooses from it and explains its choice. It can be wrong about a detail, so have a look at the trailer and the store page before you buy.</p></details>
+<details><summary>How does it know if my PC can run a game?</summary><p>You choose your graphics card, processor and memory from a list. The app compares them with the minimum requirements on Steam. That is a good guide, but not a promise about frame rates.</p></details>
+<details><summary>Which languages does it speak?</summary><p>The app itself is available in 15 languages, and the AI answers in the language of your question.</p></details></div><p style="margin:30px 0 0"><a class="get" data-play href="https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar&amp;referrer=utm_source%3Dweb%26utm_medium%3Droom%26utm_campaign%3Dhome_en"><svg viewBox="0 0 512 512" aria-hidden="true"><path fill="#4285F4" d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3L303.6 256 47 0z"/><path fill="#34A853" d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1z"/><path fill="#EA4335" d="M104.6 499 325.3 277.7l60.1 60.1L104.6 499z"/><path fill="#FBBC04" d="M472.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8z"/></svg>Get it on Google Play</a></p></section>
+</main>
+<footer><div class="wrap">
+<div class="fl"><a href="/free-pc-games">Free games</a><a href="/games">Game lists</a><a href="/play">Play with friends</a><a href="/rooms-privacy">Website privacy</a>
+<a href="https://mewing-conifer-7fe.notion.site/Privacy-Policy-33404abdc779804fab41c367c4dc06d4" rel="noopener">App privacy</a>
+<a href="https://mewing-conifer-7fe.notion.site/Terms-of-Service-33404abdc77980b799a1cc44422cc1c7" rel="noopener">Terms</a>
+<a href="https://discord.gg/C74zwcyKn" rel="noopener">Discord</a><a href="mailto:lisowuapp@gmail.com">Contact</a></div>
+<div class="fl"><a href="/?lang=en" hreflang="en" lang="en" aria-current="page">English</a><a href="/tr" hreflang="tr" lang="tr">Türkçe</a></div>
+<p>Game pictures and facts come from Steam. GameSeek is not affiliated with, or endorsed by, Valve, Steam or the publishers of the games named here. All names and pictures belong to their owners.</p>
+</div></footer>
+<div class="bar" id="bar"><img src="/assets/icon-64.png" alt="" width="42" height="42"><span><b>Games that fit you</b>Free for Android</span><a class="mini" data-play href="https://play.google.com/store/apps/details?id=com.lisowuapp.gameradar&amp;referrer=utm_source%3Dweb%26utm_medium%3Droom%26utm_campaign%3Dhome_en">Get the app</a><button type="button" aria-label="Close">×</button></div>
 </body>
 </html>
